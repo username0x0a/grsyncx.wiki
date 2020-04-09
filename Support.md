@@ -4,7 +4,7 @@ _grsyncx_ is developed to be an easy-to-use synchronize and backup tool. The mai
 
 ![Main window of grsyncx](https://i.imgur.com/oDnOrxx.png)
 
-If your plan is to use _grsyncx_ as your main tool for backup of files, please investigate and understand the limits of it. _grsyncx_ is very easy to use, yet having quite a lot of options to toggle, but it's not primarily meant to be a Time Machine alternative due to the extended features set Time Machine has. If making a one-time, 1:1 clone of your data is the right way you can handle some data, you can use _grsyncx_ with no hesitation.
+If your plan is to use _grsyncx_ as your main tool for backup of files, please investigate and understand the limits of it. _grsyncx_ is very easy to use, yet having quite a lot of options to toggle, but it's not primarily meant to be a Time Machine alternative due to the extended features set Time Machine has. If making a one-time, 1:1 clone of your data is the right way you desire to handle the data, you can use _grsyncx_ with no hesitation.
 
 Caution: before a real execution of a task please perform a Simulated run. This can be accessed by pressing a *_Chess_* figure button in the app window's title bar.
 
